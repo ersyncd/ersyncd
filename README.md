@@ -49,10 +49,3 @@ Berlatar belakang teknis yang kuat, saya terbiasa menangani logika backend hingg
 </p>
 
 ---
-
-### 📊 GitHub Stats
-<p align="left">
-<a href="https://github.com/ersyncd">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ersyncd&layout=compact&theme=radical&hide_border=true&langs_count=6&hide=html,css" />
-</a>
-</p>
